@@ -1,4 +1,7 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Pratham Mendon</h1>
+
+<h1 align="center">
+  Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Pratham Mendon
+</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
@@ -7,56 +10,152 @@
 <h3 align="center"><em>💡 Breaking Systems, Building Solutions.</em></h3>
 
 <p align="center">
-  Cybersecurity Enthusiast&nbsp; | &nbsp;CTF Player&nbsp; | &nbsp;Developer&nbsp; | &nbsp;Lifelong Learner
+  Cybersecurity Enthusiast &nbsp;|&nbsp; CTF Player &nbsp;|&nbsp;
+  Software Developer &nbsp;|&nbsp; Tech Explorer
 </p>
+
+<p align="center">
+  I'm a Computer Science and Engineering (IoT) student passionate about
+  cybersecurity, software development, and solving complex technical challenges.
+  I enjoy exploring how systems work, identifying vulnerabilities, and building
+  solutions that make a difference.
+</p>
+
+<p align="center">
+  From competing in CTFs and exploring digital forensics to developing
+  Android applications and backend systems, I'm always looking for something
+  new to learn, build, or break.
+</p>
+
+---
+
+## 🏆 CTFs & Achievements
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ScriptCTF-19th%20Place-8A2BE2?style=for-the-badge&logo=hackthebox&logoColor=white" />
+  <img src="https://img.shields.io/badge/SecLeaf-4th%20Place-00A86B?style=for-the-badge&logo=hackthebox&logoColor=white" />
+</p>
+
+- 🥇 **SecLeaf CTF** — Secured 4th place with team `Expl01t_Sabha` among 391 teams.
+- 🏅 **ScriptCTF** — Achieved 19th place among 1,249 teams on the final adjusted leaderboard.
+
+**Areas I explore:**
+- 🔍 OSINT & Digital Forensics
+- 🌐 Web Security & Exploitation
+- 🔐 Cryptography
+- 🐧 Linux & System Security
+- 🧩 Reverse Engineering & Problem Solving
+
+---
+
+## 🚀 Projects
+
+### 🔹 AnomalyX
+**Network Traffic Anomaly Detection Platform**
+
+A web-based platform designed to detect network traffic anomalies using machine learning.
+
+`Python` `Flask` `Random Forest` `Machine Learning`
+
+### 🔹 Howzzat
+**Android Cricket Application**
+
+An Android cricket application focused on delivering match information and cricket-related experiences through a modern mobile interface.
+
+`Kotlin` `Jetpack Compose` `Material 3` `Retrofit`
+
+### 🔹 SONIX
+**Feel Every Beat – Web Music Player**
+
+A web-based music player featuring music discovery, user authentication, and backend-powered music management.
+
+`JavaScript` `Node.js` `Express.js` `MongoDB`
+
+### 🔹 KhelSetu
+**Sports Performance & Athlete Development Platform**
+
+A sports-tech concept connecting athletes and coaches through performance tracking, feedback, and AI-assisted video analysis.
+
+`Python` `OpenCV` `MediaPipe` `TensorFlow Lite` `Firebase`
+
+---
+
+## 🛠️ Languages & Technologies
+
+### 💻 Programming Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,kotlin,js" />
+</p>
+
+### 🌐 Web & Backend Development
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,nodejs,express,django,flask" />
+</p>
+
+### 📱 Android Development
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin" />
+</p>
+
+### 🗄️ Databases
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres" />
+</p>
+
+### 🔐 Cybersecurity & Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,kali,git,github,vscode,postman" />
+</p>
+
+**Additional tools:** Wireshark, ExifTool, Binwalk, John the Ripper, GDB, pwntools, zsteg and tshark.
+
+---
 
 ## 📊 GitHub Stats & Trophies
+
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=pratham-m12"><img src="https://www.gitskins.com/api/section/stats?username=pratham-m12&theme=github-dark&mode=dark" alt="pratham-m12's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=pratham-m12&theme=nightowl&hide_border=true&cache_seconds=86400" alt="pratham-m12's GitHub Streak" width="49%" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=pratham-m12&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=pratham-m12&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=pratham-m12&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratham-m12&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=pratham-m12&theme=github-dark&mode=dark" alt="Pratham Mendon's GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=pratham-m12&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
 </p>
+
+## 📈 Contribution Activity
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=pratham-m12&theme=github-dark&mode=dark" alt="pratham-m12's Activity Graph" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=pratham-m12&theme=tokyo-night&hide_border=true" />
 </p>
 
-## 🛠️ Languages & Tools
+---
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+## 🤝 Connect With Me
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/prathammendon12">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:prathammendon12@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="40" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/pratham-m12">
+    <img src="https://skillicons.dev/icons?i=github" width="40" />
+  </a>
+</p>
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+---
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <em>"The best way to understand a system is to build it, break it, and build it better."</em>
+</p>
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=pratham-m12&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=pratham-m12&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=pratham-m12&theme=github-dark&mode=dark" />
-</picture>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Pratham Mendon · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=pratham-m12">GitSkins</a></sub></p>
+<p align="center">
+  ⭐ Thanks for visiting my profile! Let's connect and build something awesome.
+</p>
