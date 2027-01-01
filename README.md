@@ -2,9 +2,13 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## 📌 About Me
-- 💡 <em>✏️ Breaking Systems, Building Solutions.</em>
-<em>Cybersecurity Enthusiast | CTF Player | Developer | Lifelong Learner</em>
+<h2 align="center">📌 About Me</h2>
+
+<h3 align="center"><em>💡 Breaking Systems, Building Solutions.</em></h3>
+
+<p align="center">
+  Cybersecurity Enthusiast&nbsp; | &nbsp;CTF Player&nbsp; | &nbsp;Developer&nbsp; | &nbsp;Lifelong Learner
+</p>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
