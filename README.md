@@ -167,25 +167,27 @@ A web-based music player featuring music discovery, user authentication, and bac
 
 ---
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=pratham-m12&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=pratham-m12&theme=tokyonight&hide_border=true" />
+  <img
+    width="49%"
+    src="./profile/stats.svg"
+    alt="GitHub Stats"
+  />
+  <img
+    width="49%"
+    src="https://streak-stats.demolab.com/?user=Pratham-M12&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
 </p>
 
 <p align="center">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratham-m12&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=pratham-m12&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
-</p>
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=pratham-m12&theme=tokyo-night&hide_border=true" />
+  <img
+    width="45%"
+    src="./profile/top-langs.svg"
+    alt="Top Languages"
+  />
 </p>
 
 ---
